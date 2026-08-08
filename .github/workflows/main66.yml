@@ -1,0 +1,27 @@
+name: Python Test
+
+on:
+  push:
+    branches:
+      - main
+      - feature11
+      - feature22
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Show files
+        run: ls -la
+
+      - name: Test Python
+        run: python file.py
