@@ -1,0 +1,6 @@
+name = "Sai Mohan Reddy"
+age = 25
+
+print("Hello, my name is", name)
+print("My age is", age)
+print("I am learning Python!")
